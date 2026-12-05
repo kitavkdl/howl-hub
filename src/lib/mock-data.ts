@@ -91,6 +91,11 @@ export const emailSummaries: EmailSummary[] = [
   { id: "m1", from: "CSE 214 Instructor", subject: "Homework 5 deadline extended", receivedAt: at(-1, "09:12"), summary: "Homework 5 is now due tonight at 11:59 PM instead of yesterday.", important: true, courseId: "cse214" },
   { id: "m2", from: "Registrar", subject: "Final exam schedule posted", receivedAt: at(-2, "14:00"), summary: "The fall final exam schedule is online. Check your exam times and rooms.", important: true },
   { id: "m3", from: "Campus Dining", subject: "Holiday hours", receivedAt: at(-3, "11:30"), summary: "Dining halls have reduced hours during the last week of classes.", important: false },
+  { id: "m4", from: "AMS 151 Instructor", subject: "Quiz 4 review topics", receivedAt: at(-1, "16:20"), summary: "Quiz 4 will cover derivatives and the chain rule. Review the practice problems from this week's recitation.", important: true, courseId: "ams151" },
+  { id: "m5", from: "WRT 102 Instructor", subject: "Workshop groups this week", receivedAt: at(0, "08:45"), summary: "Bring a printed copy of your essay draft to workshop. You will exchange feedback with your assigned group.", important: false, courseId: "wrt102" },
+  { id: "m6", from: "CSE 214 Course Staff", subject: "Office hours moved online", receivedAt: at(-1, "12:05"), summary: "Today's office hours will be held over video chat because the instructor is away from campus. The meeting link is on Brightspace.", important: false, courseId: "cse214" },
+  { id: "m7", from: "Student Accounts", subject: "Spring billing statement available", receivedAt: at(-2, "09:30"), summary: "Your spring billing statement is ready to view in SOLAR. Payment deadlines and available payment options are listed there.", important: true },
+  { id: "m8", from: "AMS 151 Course Staff", subject: "Recitation room update", receivedAt: at(0, "07:50"), summary: "This week's recitation will meet in Physics P117 instead of the usual room.", important: false, courseId: "ams151" },
 ];
 
 export const studyRooms: StudyRoom[] = [
